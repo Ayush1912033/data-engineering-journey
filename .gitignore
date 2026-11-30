@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+
+# Data files
+data/raw/
+data/processed/
+*.csv
+*.gz
+*.parquet
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Test cache
+.pytest_cache/
+
+# Editor files
+.vscode/
+.DS_Store
